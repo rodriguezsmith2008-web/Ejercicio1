@@ -58,7 +58,7 @@ a {
 a:hover {
   color: rgb(0, 174, 255);
   font-weight: bold;
- 
+
 }
 
 .contactenos {
@@ -68,86 +68,91 @@ a:hover {
 }
 
 .buscador {
-    display: flex;
-    flex-direction: row;
-    background-color: #111;
-    color: white;
-    text-align: center;
-    padding: 20px 0;
-    align-items: center;
-    height: 8%;
-    justify-content: space-around;
+  display: flex;
+  flex-direction: row;
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  align-items: center;
+  height: 8%;
+  justify-content: space-around;
 }
 
 .buscador h3 {
 
-    font-size: 20px;
-    margin-left: 20px;
-    font-weight: bold;
+  font-size: 20px;
+  margin-left: 20px;
+  font-weight: bold;
 }
 
 .busca {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
 
 input {
-    height: 25px;
-    width: 240px;
-    font-size: 15px;
-    padding: 5px 10px;
-    color: #333;
-    border: 1px solid #ccc;
-    margin: 5px;
+  height: 25px;
+  width: 240px;
+  font-size: 15px;
+  padding: 5px 10px;
+  color: #333;
+  border: 1px solid #ccc;
+  margin: 5px;
 
 }
 
 button {
-    background-color: orangered;
-    color: white;
-    padding: 8px 20px;
-    font-size: 16px;
-    border: none;
-    font-weight: bold;
-    height: 30px;
-    align-items: center;
+  background-color: orangered;
+  color: white;
+  padding: 8px 20px;
+  font-size: 16px;
+  border: none;
+  font-weight: bold;
+  height: 30px;
+  align-items: center;
 
 
 }
+
 button:hover {
   background-color: #7d7d7d;
 
 }
+
 main {
   height: 75%;
   display: flex;
-  flex-direction: row;
-  justify-content: center;
+  padding-left: 10%;
+  align-items: center;
 }
 
 article {
   display: flex;
+  justify-content: center;
   flex-direction: column;
   width: 50%;
   margin: 20px;
 }
 
 aside {
-  align-items: center;
   display: flex;
+  align-items: center;
+  justify-content: center;
   flex-direction: column;
   width: 50%;
-
+  margin: 20px;
 }
 
 article input {
   width: 100%;
   box-sizing: border-box;
 }
+
 h3 {
-    margin: 10px 0px 20px;
+  margin: 10px 0px 20px;
 }
 
 
@@ -172,14 +177,15 @@ article button {
 
 .info {
 
-  width: 40%;
+  width: 50%;
   height: 10%;
+  justify-content: center;
   background-color: #2a2a2a;
   color: white;
   height: min-content;
   margin: 30px;
   font-size: xx-small;
-      padding: 20px 20px 20px 10px;
+  padding: 20px 20px 20px 10px;
 }
 
 img {
