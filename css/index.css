@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+
+  height: 100%;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+
+nav {
+  background-color: black;
+  border-bottom: 3px solid rgb(0, 174, 255);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 10%;
+  padding: 15px 0;
+  font-size: 16px;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+}
+
+.inicio {
+  color: #00aeff;
+  padding-bottom: 2px;
+  
+}
+
+h1 {
+  margin-right: 5px;
+  color: white;
+}
+
+.textcolor {
+  color: rgb(0, 174, 255);
+}
+
+.navegar {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 2px;
+}
+
+a:hover {
+  color: rgb(0, 174, 255);
+  font-weight: bold;
+
+}
+
+
+main {
+  height: 83%;
+}
+
+article {
+  background-image: url(../assest/images/cabecera.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  height: 45%;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+article h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+article p {
+  font-size: 16px;
+
+}
+
+
+.buscador {
+  display: flex;
+  flex-direction: row;
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.buscador h3 {
+
+  font-size: 20px;
+  font-size: larger;
+  font-weight: bold;
+}
+
+.busca {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+input {
+  height: 34px;
+  width: 280px;
+  font-size: 15px;
+  padding: 5px 10px;
+  color: #333;
+  border: 1px solid #ccc;
+
+}
+
+button {
+  background-color: orangered;
+  color: white;
+  padding: 8px 20px;
+  font-size: 16px;
+  border: none;
+  font-weight: bold;
+
+
+}
+
+button:hover {
+  background-color: #7d7d7d;
+
+}
+
+
+aside {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 30px 20px;
+  background-color: #fff;
+}
+
+.logos {
+  width: 25%;
+  text-align: center;
+  padding: 20px;
+
+  margin: 10px;
+
+
+}
+
+
+
+.logos img {
+  max-width: 80px;
+  margin-bottom: 10px;
+}
+
+.logos p {
+  font-size: 14px;
+  color: #555;
+}
+
+.logos h4 {
+  margin-bottom: 8px;
+}
+
+
+footer {
+  background-color: #00aeff;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+  height: 7%;
+}
